@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=Soft&color=auto&height=300&section=header&text=Welcome%20&fontSize=80&desc=Acqu-hire Wiki&animation=fadeIn" />
+<img src="https://capsule-render.vercel.app/api?type=Soft&color=auto&height=400&section=header&text=Welcome%20&fontSize=80&desc=Acqu-hire Wiki&animation=fadeIn" />
 
 
 
