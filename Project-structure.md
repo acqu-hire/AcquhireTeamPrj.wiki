@@ -1,4 +1,4 @@
-## ✔️ 프로젝트 전체 패키지 및 클래스 구조
+## ✔️ 프로젝트 전체 구성
 <p align="center"><img src="https://user-images.githubusercontent.com/117618309/218315904-94b17587-e412-4ddc-92c0-582fc6d7b319.png" width="80%"></p>
 
 ## ✔️ 자바 패키지 및 클래스
