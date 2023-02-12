@@ -1,4 +1,7 @@
-Welcome to the AcquhireTeamPrj wiki!
+<img src="https://capsule-render.vercel.app/api?type=Soft&color=auto&height=300&section=header&text=Welcome%20&fontSize=80&desc=Acqu-hire Wiki&animation=fadeIn" />
+
+
+
 
 📚 Wiki List
 - [Project structure](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/Project-structure)
