@@ -2,3 +2,8 @@
 * [프로젝트 패키지 및 클래스 구성](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/Project-structure)
 * [XML 설정파일](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/XML-configuration)
 * [라이브러리(pom.xml)](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/Library(pom.xml))
+* [테이블 구성](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/ERD)
+* [데이터 흐름도](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/DFD)
+* [메뉴 상세](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/Menu-Detail)
+
+### 기능 및 기술
