@@ -10,3 +10,6 @@
 - [ERD](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/ERD)
 - [DFD](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/DFD)
 - [Menu Detail](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/Menu-Detail)
+
+🚀 Update
+- 23.02.15~16 글쓰기폼, 수정폼 CKEditor 변경
