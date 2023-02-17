@@ -6,6 +6,9 @@
 * [데이터 흐름도](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/DFD)
 * [메뉴 상세](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/Menu-Detail)
 
+### 페이지 상세
+* [main(index.jsp)](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/main(index.jsp))
+
 ### 기능 및 기술
 
 ### 업데이트
