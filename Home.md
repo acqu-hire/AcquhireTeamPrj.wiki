@@ -11,5 +11,8 @@
 - [DFD](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/DFD)
 - [Menu Detail](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/Menu-Detail)
 
+📃 View Detail
+- [main(index.jsp)](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/main(index.jsp))
+
 🚀 Update
 - 23.02.15~16 글쓰기폼, 수정폼 CKEditor 변경
