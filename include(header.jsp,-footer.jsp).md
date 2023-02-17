@@ -13,7 +13,7 @@
 <%@ include file="include/footer.jsp" %>
 ```
 
-- header.jsp 주요 코드
+### header.jsp 주요 코드
 ```
 <%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core"%>
 ...
@@ -87,8 +87,8 @@
 </c:choose>
 ```
 
-- footer.jsp 코드
-     - 각종 회사 정보와 저작권 등을 표시
+### footer.jsp 코드
+- 각종 회사 정보와 저작권 등을 표시
 ```
 
 	<!-- Footer -->
