@@ -15,6 +15,8 @@
 
 - header.jsp 주요 코드
 ```
+<%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core"%>
+...
 // context이름을 상대주소 관리하기 위해 사용
 // 상대주소이기 때문에 context 이름이 변경되어도 수정할 필요가 없음
 <c:set var="contextPath" value="${pageContext.request.contextPath}" />
@@ -23,14 +25,18 @@
 <script src="${contextPath}/resources/js/bootstrap.min.js" type="text/javascript"></script>
 ```
 ```
+<%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core"%>
+<%@ taglib uri="http://java.sun.com/jsp/jstl/functions" prefix="fn" %>
 // reqeust객체의 URL값을 가져옴
 <c:set var="url_" value="${requestScope['javax.servlet.forward.servlet_path']}" />
+// jstl functions 태그를 이용해 가져온 url(매핑주소)을 소문자로 바꿈
 <c:set var="url" value="${fn:toLowerCase(url_)}" />
 ...
 <c:choose>
-// 세션 키 값 id가 없으면(로그인x or 세션만료) 나타나는 상단메뉴
+  // 세션 키 값 id가 있으면(로그인o) 나타나는 상단메뉴
   <c:when test="${!empty sessionScope.id}">
     <li class="nav-item">
+      // 앞서 저장한 URL(매핑주소)에 메뉴명이 포함되었을시 활성화(active)
       <a class="nav-link ${fn:contains(url ,'notice')?'active':''}" href="<c:url value='/notice/select_all_view'/>">공지사항</a>
     </li>
     <li class="nav-item">
@@ -50,12 +56,14 @@
       <a class="dropdown-item" href="<c:url value='/member/detail?id=${sessionScope.id}'/>">회원정보</a>
         <div class="dropdown-divider"></div>
       <a class="dropdown-item" id="logout" href="#">로그아웃</a>
+    // 세션 키 값 id가 "admin"일 경우 관리자 페이지 드롭다운 메뉴가 생긴다.
     <c:if test="${sessionScope.id == 'admin'}">
       <a class="dropdown-item" href="#"><i class="fa-solid fa-user-tie"></i>관리자 페이지</a>
     </c:if>
     </div>
     </li>
   </c:when>
+  // 세션 키 값 id가 없으면(로그인x or 세션만료) 나타나는 상단메뉴
   <c:otherwise>
     <li class="nav-item">
       <a class="nav-link ${fn:contains(url ,'notice')?'active':''}" href="<c:url value='/notice/select_all_view'/>">공지사항</a>
