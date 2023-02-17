@@ -5,7 +5,7 @@
 - header와 footer는 모든페이지에 반복되기 때문에 jsp 태그를 이용한다.
 - header에 공통적으로 사용되는 변수나 외부 연결 스크립트,css,라이브러리 등의 코드를 작성한다.
 - 특정 페이지에서만 필요한 외부링크는 해당링크에 추가한다. (불필요한 외부링크를 통한 리소스 다운로드 방지)
-```
+```jsp
 // jsp페이지 상단
 <%@ include file="include/header.jsp" %>
 ...
@@ -15,7 +15,7 @@
 
 ### header.jsp 코드
 1. 
-```
+```jsp
 <%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core"%>
 
 <c:set var="contextPath" value="${pageContext.request.contextPath}" />
@@ -27,7 +27,7 @@
 - 상대주소이기 때문에 context 이름이 변경되어도 수정할 필요가 없다.
 
 2. 
-```
+```jsp
 <%@ taglib uri="http://java.sun.com/jsp/jstl/functions" prefix="fn" %>
 <c:set var="url_" value="${requestScope['javax.servlet.forward.servlet_path']}" />
 <c:set var="url" value="${fn:toLowerCase(url_)}" />
@@ -36,7 +36,7 @@
 - jstl functions 태그를 이용해 가져온 url(매핑주소)을 소문자로 바꿈
 
 3. 
-```
+```jsp
 <c:choose>
   <c:when test="${!empty sessionScope.id}">
     <li class="nav-item">
@@ -92,7 +92,7 @@
 - 세션 키 "id"의 값이 "admin"일 경우 관리자 페이지 드롭다운 메뉴가 생긴다. -> <c:if test="${sessionScope.id == 'admin'}">
 ### footer.jsp 코드
 - 회사나 단체의 정보와 저작권 등을 표시
-```
+```jsp
 
 	<!-- Footer -->
 <hr>
