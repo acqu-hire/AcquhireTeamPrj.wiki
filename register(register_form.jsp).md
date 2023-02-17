@@ -9,7 +9,7 @@
 
 ## register_form.jsp 코드
 1. id중복체크(ajax)
-```
+```html
 <form method="post" action="./register">
   <div class="form-group row">
     <input type="text" name="항목" id="항목">
@@ -23,7 +23,7 @@
   <input type="hidden" name="idCheck" id="idCheck">
 ...
 ```
-```
+```js
 // register.js 파일
 /* 중복체크 확인 */
 		if($("#idCheck").val() != 1) {
@@ -76,10 +76,11 @@ public class MemberController {
     return result;
   }
 ```
-- 중복체크 버튼을 누르면 id값이 "id"인 input태그의 내용을 id변수에 담는다.
+- 중복체크 버튼을 누르면 id값이 "id"인 input태그의 내용을 id변수에 담는다. -> var id = $("#id").val();
 - 자바스크립트 search함수를 이용해 정규표현식과 주어진 스트링(id변수의 값)간에 첫번째로 매치되는 것의 인덱스를 반환한다. 찾지 못하면 -1 를 반환한다.
-- \s 공백 정규식
-- ajax(비동기) 방식으로 변수 id를 JSON형태로 /idCheck 매핑url을 전송한다.
+- \s 공백 정규식 -> if (id.search(/\s/) != -1) {
+- ajax(비동기) 방식으로 변수 id를 JSON형태로 /idCheck 매핑url을 통해 전송한다.
+- 매핑된 Controller를 통해 DB조회 후 결과를 반환한다.
 - DB로 조회한 결과(result)가 중복된 아이디가 없을 경우 id값이 "idCheck"인 input태그의 value를 1로 적용한다.
 - 유효성 검사를 통해 hidden타입의 input의 id값이 "idCheck"인 값을 확인해 value가 1이 아니면 alert 창을 통해 중복확인을 하도록 한다.
 
