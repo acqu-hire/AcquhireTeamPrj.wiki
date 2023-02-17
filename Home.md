@@ -12,7 +12,7 @@
 - [Menu Detail](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/Menu-Detail)
 
 📃 View Detail
-- [include(header.jsp, footer.jsp)](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/include(header.jsp,-footer.jsp))
+- [layout(header.jsp, footer.jsp)](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/include(header.jsp,-footer.jsp))
 - [main(index.jsp)](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/main(index.jsp))
 
 🚀 Update
