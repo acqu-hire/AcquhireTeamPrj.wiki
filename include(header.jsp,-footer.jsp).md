@@ -14,6 +14,7 @@
 ```
 
 ### header.jsp 코드
+1. 
 ```
 <%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core"%>
 
@@ -25,7 +26,7 @@
 - context이름을 상대주소로 사용하기 위해 사용
 - 상대주소이기 때문에 context 이름이 변경되어도 수정할 필요가 없다.
 
-
+2. 
 ```
 <%@ taglib uri="http://java.sun.com/jsp/jstl/functions" prefix="fn" %>
 <c:set var="url_" value="${requestScope['javax.servlet.forward.servlet_path']}" />
@@ -34,7 +35,7 @@
 - reqeust객체의 URL값을 가져옴 -> ${requestScope['javax.servlet.forward.servlet_path']}
 - jstl functions 태그를 이용해 가져온 url(매핑주소)을 소문자로 바꿈
 
-
+3. 
 ```
 <c:choose>
   <c:when test="${!empty sessionScope.id}">
