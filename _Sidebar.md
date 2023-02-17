@@ -7,3 +7,6 @@
 * [메뉴 상세](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/Menu-Detail)
 
 ### 기능 및 기술
+
+### 업데이트
+* [23.02.15~16 글쓰기폼, 수정폼 CKEditor 변경]()
