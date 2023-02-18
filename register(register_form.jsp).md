@@ -2,9 +2,9 @@
 ![image](https://user-images.githubusercontent.com/117618309/219864842-911db0fd-ec2a-4c82-b864-4247d202492b.png)
 
 ## 코드구성
-- form태그 안에 회원가입 정보들은 input태그를 통해 post 방식으로 전송
-- 각 가입정보는 jquery를 이용한 유효성 검사(register.js)
-- ajax를 이용해 비동기 방식의 중복ID를 체크한다.
+- form태그 안에 회원가입 정보들은 input태그를 통해 **post 방식**으로 전송
+- 각 가입정보는 jquery를 이용한 **유효성 검사**(register.js)
+- **ajax**를 이용해 비동기 방식의 중복ID를 체크한다.
 - 주소입력은 [공공데이터 포털 행정안전부 주소기반산업지원서비스 주소API](https://business.juso.go.kr/addrlink/main.do?cPath=99MM) 사용
 
 ### register_form.jsp 코드
@@ -23,7 +23,7 @@
   <input type="hidden" name="idCheck" id="idCheck">
 
 ```
-- 차후 [register.js](#register-js코드)에 유효성 검사를 통해 마지막 type이 hidden인 input태그의 value가 1이 아니면 중복확인을 하게끔 적용
+- [register.js](#register-js코드)에 유효성 검사를 통해 마지막 type이 hidden인 input태그의 value가 1이 아니면 중복확인을 하게끔 적용
 
 2. 공공데이터포털 주소API
 ```jsp
@@ -61,7 +61,7 @@ function jusoCallBack(zipNo, roadAddrPart1, roadAddrPart2, addrDetail) {
 	$("#addrDetail").val(addrDetail);
 }
 ```
-- window.open을 통해 새창을 띄우고 
+- 자세한 동작방식은 별도로 작성 [링크]()
 ### register js코드
 
 ```js
@@ -104,10 +104,10 @@ $(function(){
 	});
 })
 ```
-- 중복체크 버튼을 누르면 id값이 "id"인 input태그의 내용을 id변수에 담는다. -> var id = $("#id").val();
+- 중복체크 버튼을 누르면 id값이 "id"인 input태그의 내용을 id변수에 담는다. -> **var id = $("#id").val();**
 - 자바스크립트 search함수를 이용해 정규표현식과 주어진 스트링(id변수의 값)간에 첫번째로 매치되는 것의 인덱스를 반환한다. 찾지 못하면 -1 를 반환한다.
-- \s 공백 정규식 -> if (id.search(/\s/) != -1) {
-- ajax(비동기) 방식으로 변수 id를 JSON형태로 담아 그 데이터를 /idCheck 매핑url을 통해 전송한다.
+- \s 공백 정규식 -> **if (id.search(/\s/) != -1) {**
+- **ajax(비동기)** 방식으로 변수 id를 ***JSON형태***로 담아 그 데이터를 /idCheck 매핑url을 통해 전송한다.
 - 조회시 중복된 아이디가 없으면 id값이 "id"인 태그에 value를 1로 설정
 
 ### MemberController.java 코드
@@ -123,7 +123,7 @@ public class MemberController {
     return result;
   }
 ```
-- 요청은 Controller를 통해 서비스 계층으로 넘어온 데이터를 넘겨 결과를 반환받는다.
+- 요청은 Controller를 통해 데이터를 받으면 각 계층(Service,DAO)을 거쳐 반환한 결과 값을 반환한다.
 
 
 
