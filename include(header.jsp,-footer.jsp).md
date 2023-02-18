@@ -90,7 +90,7 @@
 - jstl core 라이브러리의 choose태그를 이용해 session에 키 "id"를 확인하여 로그인 여부를 확인해 메뉴구성을 달리한다.
 - 앞서 저장한 URL(매핑주소)에 메뉴명이 포함되었을시 활성화(active) -> ${fn:contains(url ,'notice')?'active':''}
 - 세션 키 "id"의 값이 "admin"일 경우 관리자 페이지 드롭다운 메뉴가 생긴다. -> <c:if test="${sessionScope.id == 'admin'}">(관리자 페이지 미구현)
-### footer.jsp 코드
+### 📌footer.jsp 코드
 - 회사나 단체의 정보와 저작권 등을 표시
 ```jsp
 
