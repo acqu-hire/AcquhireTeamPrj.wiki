@@ -46,22 +46,9 @@
 </div>
 </div>
 ```
-- 우편번호찾기 버튼 클릭시 [goPopup()](#jusopopup) js함수 호출
+- 우편번호찾기 버튼 클릭시 [goPopup()](#gopopup-함수) js함수 호출
 
-#### jusoPopup
-```js
-// register.js
-function goPopup(){
-	var pop = window.open("/jusoPopup","pop", "width=570,height=420,scrollbars=yes,resizable=yes");	
-}
-function jusoCallBack(zipNo, roadAddrPart1, roadAddrPart2, addrDetail) {
-	$("#zipNo").val(zipNo);
-	$("#roadAddrPart1").val(roadAddrPart1);
-	$("#roadAddrPart2").val(roadAddrPart2);
-	$("#addrDetail").val(addrDetail);
-}
-```
-- 자세한 동작방식은 별도로 작성 [링크]()
+
 ### register js코드
 
 ```js
@@ -109,7 +96,20 @@ $(function(){
 - \s 공백 정규식 -> **if (id.search(/\s/) != -1) {**
 - **ajax(비동기)** 방식으로 변수 id를 ***JSON형태***로 담아 그 데이터를 /idCheck 매핑url을 통해 전송한다.
 - 조회시 중복된 아이디가 없으면 id값이 "id"인 태그에 value를 1로 설정
-
+#### goPopup 함수
+```js
+// register.js
+function goPopup(){
+	var pop = window.open("/jusoPopup","pop", "width=570,height=420,scrollbars=yes,resizable=yes");	
+}
+function jusoCallBack(zipNo, roadAddrPart1, roadAddrPart2, addrDetail) {
+	$("#zipNo").val(zipNo);
+	$("#roadAddrPart1").val(roadAddrPart1);
+	$("#roadAddrPart2").val(roadAddrPart2);
+	$("#addrDetail").val(addrDetail);
+}
+```
+- 자세한 동작방식은 별도로 작성 [링크]()
 ### MemberController.java 코드
 ```java
 public class MemberController {
