@@ -96,7 +96,7 @@ $(function(){
 - \s 공백 정규식 -> **if (id.search(/\s/) != -1) {**
 - **ajax(비동기)** 방식으로 변수 id를 ***JSON형태***로 담아 그 데이터를 /idCheck 매핑url을 통해 전송한다.
 - 조회시 중복된 아이디가 없으면 id값이 "id"인 태그에 value를 1로 설정
-#### goPopup 함수
+#### * goPopup 함수
 ```js
 // register.js
 function goPopup(){
