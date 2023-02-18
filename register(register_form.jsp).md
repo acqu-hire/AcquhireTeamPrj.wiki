@@ -1,13 +1,13 @@
-## 디렉토리 구조
+## ✔️디렉토리 구조
 ![image](https://user-images.githubusercontent.com/117618309/219864842-911db0fd-ec2a-4c82-b864-4247d202492b.png)
 
-## 코드구성
+## ✔️코드구성
 - form태그 안에 회원가입 정보들은 input태그를 통해 **post 방식**으로 전송
 - 각 가입정보는 jquery를 이용한 **유효성 검사**(register.js)
 - **ajax**를 이용해 비동기 방식의 중복ID를 체크한다.
 - 주소입력은 [공공데이터 포털 행정안전부 주소기반산업지원서비스 주소API](https://business.juso.go.kr/addrlink/main.do?cPath=99MM) 사용
 
-### register_form.jsp 코드
+### 📌register_form.jsp 코드
 1. id중복체크(ajax)
 ```html
 <form method="post" action="./register">
@@ -49,7 +49,7 @@
 - 우편번호찾기 버튼 클릭시 [goPopup()](#gopopup-함수) js함수 호출
 
 
-### register js코드
+### 📌register js코드
 
 ```js
 /* 중복체크 확인 */
@@ -110,7 +110,7 @@ function jusoCallBack(zipNo, roadAddrPart1, roadAddrPart2, addrDetail) {
 }
 ```
 - 자세한 동작방식은 별도로 작성 [링크]()
-### MemberController.java 코드
+### 📌MemberController.java 코드
 ```java
 public class MemberController {
   @Autowired
@@ -128,5 +128,5 @@ public class MemberController {
 
 
 
-## 스토리보드
+## ✔️스토리보드
 ![image](https://user-images.githubusercontent.com/117618309/219698943-5b7a2c1c-be73-4b0b-82e1-1b482bae382e.png)
