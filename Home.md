@@ -18,6 +18,7 @@
 - [login(login.jsp)](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/login(login.jsp))
 - [member info(member_info.jsp)](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/member-info(member_info.jsp))
 - [update member info(member_update_form.jsp)](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/update-member-info(member_update_form.jsp))
+- [board list(board_list.jsp)](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/board-list(board_List.jsp))
 
 🚀 Update
 - 23.02.15~16 글쓰기폼, 수정폼 CKEditor 변경
