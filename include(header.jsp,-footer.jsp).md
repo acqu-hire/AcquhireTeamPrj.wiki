@@ -33,7 +33,7 @@
 - reqeust객체의 URL값을 가져옴 -> ${requestScope['javax.servlet.forward.servlet_path']}
 - jstl functions 태그를 이용해 가져온 url(매핑주소)을 소문자로 바꿈
 
-3. 세션
+3. ***세션***
 ```jsp
 <c:choose>
   <c:when test="${!empty sessionScope.id}">
