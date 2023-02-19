@@ -23,4 +23,5 @@
 - [update board content(board_update_form.jsp)](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/update-board-content(board_update_form.jsp))
 
 🚀 Update
-- 23.02.15~16 글쓰기폼, 수정폼 CKEditor 변경
+- 23.02.15~16 글쓰기폼, 수정폼 CKEditor 변경 [김시형]
+- 23.02.19 회원 정보 수정폼 비밀번호 확인 및 새로운 비밀번호 수정 추가 [김시형]
