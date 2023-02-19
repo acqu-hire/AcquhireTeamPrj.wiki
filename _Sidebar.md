@@ -21,6 +21,3 @@
 * [게시판 상세보기(board_list_detail.jsp)](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/board-detail(board_list_detail.jsp))
 
 ### 기능 및 기술
-
-### 업데이트
-* [23.02.15~16 글쓰기폼, 수정폼 CKEditor 변경]()
