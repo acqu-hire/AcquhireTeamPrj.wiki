@@ -16,6 +16,7 @@
 - [main(index.jsp)](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/main(index.jsp))
 - [register(register_form.jsp)](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/register(register_form.jsp))
 - [login(login.jsp)](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/login(login.jsp))
+- [update member info(member_update_form.jsp)](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/update-member-info(member_update_form.jsp))
 
 🚀 Update
 - 23.02.15~16 글쓰기폼, 수정폼 CKEditor 변경
