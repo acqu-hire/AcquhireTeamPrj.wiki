@@ -1,6 +1,3 @@
-## ✔️디렉토리 구조
-![image](https://user-images.githubusercontent.com/117618309/219660738-4c20acb7-bee6-4fb7-9d85-928b35622080.png)
-
 ## ✔️레이아웃
 - header
 - section(body)
