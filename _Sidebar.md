@@ -14,7 +14,8 @@
 * [회원가입(register_form.jsp)](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/register(register_form.jsp))
 * [로그인(login_form.jsp)](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/login(login.jsp))
 * [회원정보 페이지(member_info.jsp)](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/member-info(member_info.jsp))
-* [회원정보 수정(member_update_form)](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/update-member-info(member_update_form.jsp))
+* [회원정보 수정(member_update_form.jsp)](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/update-member-info(member_update_form.jsp))
+* [게시판 리스트(board_list.jsp)](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/board-list(board_List.jsp))
 
 ### 기능 및 기술
 
