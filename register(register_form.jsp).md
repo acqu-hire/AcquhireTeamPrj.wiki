@@ -26,8 +26,8 @@
 - API 호출 주소: http://www.juso.go.kr/addrlink/addrLinkApi.do
 - 출력 파라미터: zipNo(우편번호), roadAddrPart1(도로명주소/참고항목 제외), roadAddrPart2(도로명주소 참고항목), addrDetail(상세주소)
 - 응답 : jusoCallBack 함수를 통해 검색 및 입력 값을 해당하는 입력항목에 출력한다.
-API를 사용하여 입력한 주소를 검색하고, 검색 결과에서 사용자가 선택한 주소를 주소 입력 필드에 자동으로 채웁니다.
-자세한 가이드는 [링크](https://business.juso.go.kr/addrlink/openApi/popupApi.do)를 통해 확인할 수 있습니다.
+- API를 사용하여 입력한 주소를 검색하고, 검색 결과에서 사용자가 선택한 주소를 주소 입력 필드에 자동으로 채웁니다.
+- 자세한 가이드는 [링크](https://business.juso.go.kr/addrlink/openApi/popupApi.do)를 통해 확인할 수 있습니다.
 
 ## ✔️중복 아이디 검사
 - 입력한 아이디가 중복되는지 검사합니다. 아이디 입력란 옆에 "중복확인" 버튼을 두어 중복 여부를 실시간으로 검사할 수 있습니다.
