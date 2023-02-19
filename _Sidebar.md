@@ -17,6 +17,8 @@
 * [회원정보 수정(member_update_form.jsp)](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/update-member-info(member_update_form.jsp))
 * [게시판 리스트(board_list.jsp)](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/board-list(board_List.jsp))
 * [게시판 글쓰기(board_write_form.jsp)](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/write-board-content-form(board_write_form.jsp))
+* [게시판 글수정(board_update_form.jsp)](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/update-board-content(board_update_form.jsp))
+* [게시판 상세보기(board_list_detail.jsp)](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/board-detail(board_list_detail.jsp))
 
 ### 기능 및 기술
 
