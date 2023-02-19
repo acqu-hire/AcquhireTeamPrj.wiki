@@ -1,5 +1,3 @@
-## ✔️디렉토리 구조
-![image](https://user-images.githubusercontent.com/117618309/219660738-4c20acb7-bee6-4fb7-9d85-928b35622080.png)
 
 ## ✔️코드구성
 - header와 footer는 모든페이지에 반복되기 때문에 jsp 태그를 이용한다.
