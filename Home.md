@@ -21,6 +21,7 @@
 - [board list(board_list.jsp)](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/board-list(board_List.jsp))
 - [write board content(board_write_form.jsp)](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/write-board-content(board_write_form.jsp))
 - [update board content(board_update_form.jsp)](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/update-board-content(board_update_form.jsp))
+- [view board detail(board_list_detail)](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/board-detail(board_list_detail.jsp))
 
 🚀 Update
 - 23.02.15~16 글쓰기폼, 수정폼 CKEditor 변경 [김시형]
