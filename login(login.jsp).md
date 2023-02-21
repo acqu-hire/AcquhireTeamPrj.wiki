@@ -30,7 +30,7 @@
 
  ## ✔️ID 기억하기 기능
 1. Remember me 체크박스를 체크합니다
-2. Controller에서 ***boolean타입***으로 rememberId를 넘겨받습니다.
+2. Controller에서 ***boolean타입***으로 데이터를 넘겨받습니다.
 3. true일 경우 ***cookie***에 id값을 저장하고, false일 경우에는 저장하지 않습니다.
 4. 로그인 페이지에서는 cookie의 id값이 존재하면 id 입력필드에 해당 id값을 입력하고 체크박스가 체크됩니다.
 ![image](https://user-images.githubusercontent.com/117618309/219931966-6f357e72-d50d-493e-855f-d254d5b01dad.png)
