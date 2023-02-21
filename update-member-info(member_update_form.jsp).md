@@ -42,4 +42,4 @@
 - 현재 비밀번호가 틀리면 에러 메시지를 띄웁니다.
 
 ## ✔️주소 검색 API
-- [회원가입 페이지](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/register(register_form.jsp))참고
+- [회원가입 페이지](https://github.com/acqu-hire/AcquhireTeamPrj/wiki/register(register_form.jsp)) 참고
